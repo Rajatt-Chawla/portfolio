@@ -1,0 +1,124 @@
+.contact-container {
+  padding: 100px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.info-text {
+  font-size: 1.4rem;
+  color: var(--text-dim);
+  line-height: 1.6;
+}
+
+.social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.social-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 25px;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: 1px solid var(--glass-border);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.social-item:hover {
+  transform: translateX(10px);
+  border-color: var(--neon-blue);
+  box-shadow: 0 0 25px var(--glow-blue);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.social-item span {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--neon-purple);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.social-item p {
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.social-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.avatar-display-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.avatar-image {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  z-index: 2;
+  position: relative;
+}
+
+.avatar-glow {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, var(--glow-blue) 0%, transparent 70%);
+  filter: blur(50px);
+  opacity: 0.4;
+  z-index: 1;
+  animation: glowPulse 4s infinite ease-in-out;
+}
+
+@keyframes glowPulse {
+  0%, 100% { transform: scale(1); opacity: 0.4; }
+  50% { transform: scale(1.2); opacity: 0.6; }
+}
+
+.footer {
+  margin-top: 100px;
+  text-align: center;
+  padding-bottom: 40px;
+}
+
+.footer p {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: #444;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+  .social-links {
+    grid-template-columns: 1fr;
+  }
+  .terminal-form-container {
+    height: 350px;
+  }
+}
